@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.lolerdolwanrok_lgtm.twa",
+        "sha256_cert_fingerprints": ["18:B2:76:4C:32:1F:7E:04:79:32:6F:F4:A5:5F:5B:13:04:AA:C1:E1:4F:A4:D1:6C:BB:A9:35:08:5F:00:78:56"]
+      }
+    }]
